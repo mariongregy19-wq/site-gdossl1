@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://mariongregy19-wq.github.io/site-gdossl1/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>https://mariongregy19-wq.github.io/site-gdossl1/</loc>
+</url>
+<url>
+<loc>https://mariongregy19-wq.github.io/site-gdossl1/achat/</loc>
+<lastmod>2026-11-10T15:38:33+01:00</lastmod>
+<image:image>
+<image:loc>https://mariongregy19-wq.github.io/site-gdossl1/media/posts/4/gallery/photo-gourde-thumbnail.PNG</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://mariongregy19-wq.github.io/site-gdossl1/faq-greater-foire-aux-questions/</loc>
+<lastmod>2026-11-10T14:40:32+01:00</lastmod>
+</url>
+<url>
+<loc>https://mariongregy19-wq.github.io/site-gdossl1/la-gourde-osport/</loc>
+<lastmod>2026-11-10T15:47:08+01:00</lastmod>
+</url>
+<url>
+<loc>https://mariongregy19-wq.github.io/site-gdossl1/osport/</loc>
+<lastmod>2026-11-10T15:51:50+01:00</lastmod>
+</url>
+<url>
+<loc>https://mariongregy19-wq.github.io/site-gdossl1/qui-sommes-nous/</loc>
+<lastmod>2026-11-10T14:40:25+01:00</lastmod>
+</url>
+</urlset>

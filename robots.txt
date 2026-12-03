@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://mariongregy19-wq.github.io/site-gdossl1/sitemap.xml
